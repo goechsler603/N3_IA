@@ -1,10 +1,10 @@
-# 🧠 CAA Smart Assistant — v0.1
+#  CAA Smart Assistant — v0.1
 
 Sistema Inteligente de apoio à **Comunicação Aumentativa e Alternativa (CAA)** desenvolvido para a disciplina de Inteligência Artificial — Engenharia de Software.
 
 ---
 
-## 📋 Visão Geral
+##  Visão Geral
 
 O sistema utiliza **três agentes inteligentes** e a heurística **Greedy Best-First Search** (com Naive Bayes opcional) para sugerir pictogramas de forma inteligente e contextualizada.
 
@@ -45,7 +45,7 @@ h(n) = 0.40 × frequência_normalizada
 
 ---
 
-## 🚀 Como Executar
+##  Como Executar
 
 ### Pré-requisitos
 - Java 17+
@@ -82,7 +82,7 @@ O `proxy` no `package.json` redireciona chamadas `/api/*` para o backend automat
 
 ---
 
-## 📡 Endpoints da API REST
+##  Endpoints da API REST
 
 | Método | Rota                | Descrição                                      |
 |--------|---------------------|------------------------------------------------|
@@ -118,7 +118,7 @@ GET /api/recommend?category=Alimentação&query=água&previous=Quero&top=6
 
 ---
 
-## 🏗️ Estrutura do Projeto
+##  Estrutura do Projeto
 
 ```
 caa-smart-assistant/
@@ -156,7 +156,7 @@ caa-smart-assistant/
 
 ---
 
-## 🤖 Detalhes dos Agentes
+##  Detalhes dos Agentes
 
 ### 1. ContextAgent
 Analisa o **horário atual** e calcula o peso contextual de cada categoria usando regras de produção:
@@ -178,29 +178,3 @@ Aprende com o histórico de uso do usuário ao longo do tempo.
 ### 4. RecommendationAgent (Greedy Best-First)
 Ordena os candidatos pela função heurística `h(n)` e retorna os `topN` melhores usando uma **PriorityQueue** (max-heap). Não considera custo acumulado (g=0), priorizando a resposta mais rápida — adequado para sistemas de comunicação em tempo real.
 
----
-
-## 🛠️ Tecnologias
-
-| Componente  | Tecnologia                       |
-|-------------|----------------------------------|
-| Backend     | Java 17 + Spring Boot 3.2        |
-| Banco       | H2 (em memória, sem instalação)  |
-| ORM         | Spring Data JPA / Hibernate      |
-| Frontend    | React 18                         |
-| IA/Heurística | Greedy Best-First Search       |
-| Classificador | Naive Bayes (Laplace Smoothing)|
-
----
-
-## 👥 Integrantes do Grupo
-
-> Preencher com os nomes dos integrantes.
-
----
-
-## 📚 Referências
-
-- Russell, S.; Norvig, P. *Artificial Intelligence: A Modern Approach*, 4ª ed.
-- Spring Boot Documentation: https://spring.io/projects/spring-boot
-- React Documentation: https://react.dev
